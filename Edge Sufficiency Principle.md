@@ -2,9 +2,7 @@
 
 ## Abstract
 
-Edge Theory begins from admissible distinction and its minimal stable realization as reciprocal tension.
-
-The primitive artifact
+Edge Theory begins from admissible distinction and its minimal stable realization as reciprocal tension. The primitive artifact
 
 $$
 \{AB,BA\}
