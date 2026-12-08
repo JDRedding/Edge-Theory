@@ -1,4 +1,5 @@
-# Edge Closure Theory: ABBA, BCCB, and CAAC
+# Edge Closure Theory
+*ABBA, BCCB, and CAAC*
 
 ## Abstract
 
