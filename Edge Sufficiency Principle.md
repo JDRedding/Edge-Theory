@@ -1,4 +1,5 @@
 # The Edge Sufficiency Principle
+*Closure is an edge property, not an interior property.*
 
 ## Abstract
 
