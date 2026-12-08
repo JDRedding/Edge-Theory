@@ -1,4 +1,4 @@
-# Edge Theory Addendum 1
+# Edge Theory Addendum
 
 Edge Theory is not a point-based theory. Edge Theory is not a graph theory. Edge Theory does not begin from objects and connections. Edge Theory begins from admissible distinction and its minimal stable tension.
 
