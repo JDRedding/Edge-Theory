@@ -404,8 +404,7 @@ Reciprocal orientation.
 ## Reciprocal Edge Pair
 
 $$
-R
-=
+R =
 \{AB,BA\}
 $$
 
