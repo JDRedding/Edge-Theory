@@ -450,3 +450,16 @@ $$
 Standing. Primitive to admissible distinction.
 
 ---
+
+# 12. Future Work
+
+The present paper establishes only the minimal consequence of primitive edge structure. Several questions remain open.
+
+- Classification of admissible edge structures beyond the primitive reciprocal pair.
+- Conditions under which multiple admissible edge structures may be organized into higher-order families.
+- Formal invariance results for closure under changes of interior characterization.
+- Relationships between Edge Sufficiency and organizational constructions such as ABBA, BCCB, and ACCA.
+- Minimal conditions for globally organized edge systems.
+- Recursive promotion of edge structures into derived representational architectures.
+
+These questions concern organization rather than primitive existence. The Edge Sufficiency Principle remains independent of their resolution. Whether interiors are known, unknown, partially known, or unknowable, admissible edge structure remains sufficient for closure.
