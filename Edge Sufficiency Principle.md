@@ -1,5 +1,19 @@
 # The Edge Sufficiency Principle
 
+## Abstract
+
+Edge Theory begins from admissible distinction and its minimal stable realization as reciprocal tension.
+
+The primitive artifact
+
+$$
+\{AB,BA\}
+$$
+
+simultaneously exhibits distinction, reciprocity, orientation, primitive dynamics, primitive closure, and standing. 
+
+This paper develops a first consequence of that primitive layer. The central claim is that closure is an edge property rather than an interior property. Closure does not require characterization of interiors. Closure requires only admissible edge structure. This result is formalized as the Edge Sufficiency Principle.
+
 ## Fundamental Reduction
 
 The entire theory may be summarized as:
@@ -55,20 +69,6 @@ $$
 $$
 
 This is the Edge Sufficiency Principle.
-
-## Abstract
-
-Edge Theory begins from admissible distinction and its minimal stable realization as reciprocal tension.
-
-The primitive artifact
-
-$$
-\{AB,BA\}
-$$
-
-simultaneously exhibits distinction, reciprocity, orientation, primitive dynamics, primitive closure, and standing. 
-
-This paper develops a first consequence of that primitive layer. The central claim is that closure is an edge property rather than an interior property. Closure does not require characterization of interiors. Closure requires only admissible edge structure. This result is formalized as the Edge Sufficiency Principle.
 
 ---
 
