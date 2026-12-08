@@ -61,18 +61,12 @@ Therefore the reciprocal edge pair appears as the minimal stable expression of t
 
 ## On Shared Rays
 
-The phrase "share a ray" is organizational language.
-
-It must not be interpreted as requiring a common point or endpoint. For example:
+The phrase "share a ray" is organizational shorthand. It does not imply a common point. It does not imply a common endpoint. It does not imply a common object. For example:
 
     {AB, BA}
     {BC, CB}
 
-do not imply an underlying point B. No point has been introduced. Instead, the organizational structure reuses an orientation label. The label is representational.
-
-    The label is not an ontological object.
-
-Consequently, family construction does not require shared locations, vertices, or points.
+do not imply an underlying point B. No point has been introduced. Instead, the organizational description records a reuse of the orientation label B. The label is representational. The label is not an ontological object. Consequently, family construction does not require shared locations, vertices, or points.
 
 ## Tension and the Six Primitive Aspects
 
