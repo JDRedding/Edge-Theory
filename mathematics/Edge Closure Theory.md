@@ -21,67 +21,43 @@ This motivates the interpretation of the Relational Dynamic Geometry (RDG) Q□ 
 
 # Horizon Principle
 
-Edge Theory is not concerned with the characterization of regions, objects, interiors, or contents.
+Edge Theory studies edge relations rather than the characterization of their endpoints.
 
-Its subject is the edge.
-
-Let:
+Given any admissible pair:
 
 ```text
-Edge(X,Y)
+X, Y
 ```
 
-denote an admissible distinction between any two relationally separable domains X and Y.
-
-The horizon is not what lies beyond the edge.
-
-The horizon is the edge itself.
-
-Formally:
+define the edge-closure operator:
 
 ```text
-Horizon(X,Y) = Edge(X,Y)
+Closure(X,Y) = XYYX
 ```
 
-The endpoints are not primary.
+Examples:
 
-The edge is primary.
+```text
+ABBA
+BCCB
+ACCA
+```
+
+The horizon is the edge relation itself.
+
+It is not necessary to characterize either endpoint in order for the edge relation to participate in closure.
 
 Thus:
 
 ```text
-Characterization(X)
-    is optional
+Closure
+    depends on edges
 
-Characterization(Y)
-    is optional
-
-Existence(Edge(X,Y))
-    is sufficient
+Closure
+    does not depend on interiors
 ```
 
-The horizon therefore requires no commitment regarding the internal structure of either side of the distinction.
-
-Closure operates on the horizon relation itself.
-
-Consequently:
-
-```text
-Closure
-    depends on Edge(X,Y)
-
-Closure
-    does not depend on
-    Characterization(X)
-
-Closure
-    does not depend on
-    Characterization(Y)
-```
-
-The theory therefore refuses premature characterization of either side of a distinction.
-
-The edge alone is sufficient.
+The edge is sufficient.
 
 The horizon is the edge.
 
