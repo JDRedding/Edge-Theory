@@ -19,6 +19,41 @@ This motivates the interpretation of the Relational Dynamic Geometry (RDG) Q□ 
 
 ---
 
+# Horizon Principle
+
+Let
+
+```text
+A = characterized region
+
+C = uncharacterized region
+
+B = ∂(A,C)
+```
+
+Then:
+
+```text
+Horizon(A,C) = B
+```
+
+The horizon is not what lies beyond the boundary.
+
+The horizon is the boundary itself.
+
+Therefore:
+
+```text
+Existence(Horizon)
+    is describable
+
+Contents(Beyond Horizon)
+    are not required
+```
+
+Closure operates on the horizon relation B and does not require characterization of the interior of C.
+
+
 # Definitions
 
 Let:
