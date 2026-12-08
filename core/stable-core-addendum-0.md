@@ -86,3 +86,15 @@ The reciprocal edge pair simultaneously exhibits:
 - Standing
 
 These should not be interpreted as independent primitive artifacts. They are six aspects of a single primitive tension. The reciprocal edge pair is the minimal stable structure in which these aspects appear together.
+
+## Reuse of Labels
+
+The reuse of a label does not imply the reuse of an object. The reuse of a label does not imply the reuse of a point. The reuse of a label does not imply the reuse of a location. Labels are representational artifacts. Consequently,
+
+    {AB, BA}
+
+and
+
+    {BC, CB}
+
+reuse the symbol B without committing to the existence of a common point, vertex, object, or location. Only the representational token is reused. No additional ontology follows from label reuse alone.
