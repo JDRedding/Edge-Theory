@@ -15,9 +15,7 @@ These implications express logical dependence, not temporal or causal processes.
 **Edge Theory is neither point-based geometry nor graph theory. Admissible distinction and reciprocal tension are fundamental. Identity, objects, organization, and geometry are not independently primitive.**
 
 ## 1. Fundamental Principle
-Edge Theory begins with **admissible distinction**, not points, vertices, objects, locations, or connections.
-
-Admissible distinction generates primitive polarized tension, expressed through reciprocal orientation.
+Edge Theory begins with **admissible distinction**, not points, vertices, objects, locations, or connections. Admissible distinction generates primitive polarized tension, expressed through reciprocal orientation.
 
 $$
 D(a,b)\Rightarrow T(D)\Rightarrow R(D)=\{AB,BA\}
@@ -154,9 +152,7 @@ $$
 \neg S_D\Rightarrow\neg O
 $$
 
-Dissolution propagates logically, not necessarily temporally.
-
-Nothing remains beneath complete dissolution of the supporting distinctions.
+Dissolution propagates logically, not necessarily temporally. Nothing remains beneath complete dissolution of the supporting distinctions.
 
 ## 9. Qualification Principle
 The primitive reciprocal expression remains unqualified.
