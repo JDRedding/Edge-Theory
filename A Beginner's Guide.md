@@ -50,7 +50,7 @@ Labels possess no intrinsic identity, standing, persistence, or independent exis
 **A1. Distinction:** Distinguishability is the minimum admissible condition.
 
 $$
-D(a,b):=\operatorname{Admissible}(a\neq b)
+D(a,b):={Admissible}(a\neq b)
 $$
 
 **A2. Reciprocity:** Every admissible distinction realizes a reciprocal edge pair.
@@ -103,7 +103,7 @@ Two rays arise from reciprocal polarization, not from two independently existing
 Identity is representational, not primitive.
 
 $$
-\operatorname{Identity}(A)=\operatorname{Compress}(H_A)
+{Identity}(A)={Compress}(H_A)
 $$
 
 Identity is compressed relational history, not intrinsic persistence.
@@ -121,13 +121,13 @@ $$
 Both expressions reuse the label B.
 
 $$
-\operatorname{SharedLabel}(R_1,R_2)=B
+{SharedLabel}(R_1,R_2)=B
 $$
 
 The repeated label permits derived organizational descriptions.
 
 $$
-F(R_1,R_2):=\operatorname{FamilyLabel}(R_1,R_2;B)
+F(R_1,R_2):={FamilyLabel}(R_1,R_2;B)
 $$
 
 A shared label does not imply a shared point, endpoint, vertex, object, location, or independently persistent identity.
