@@ -2,7 +2,7 @@
 
 **v1.0 — Stable Core**
 
-A minimal formal theory of structure based on reciprocal edge pairs. Everything begins with distinction. Everything collapses without it.
+A minimal formal theory of structure based on reciprocal edge pairs. Everything begins with distinction. Everything collapses without it. Newcomers are welcomed to start with the [Beginner's Guide](https://github.com/JDRedding/Edge-Theory/blob/main/A%20Beginner's%20Guide.md).
 
 ## Overview
 
