@@ -2,8 +2,7 @@
 
 **v1.0 — Stable Core**
 
-A minimal formal theory of structure based on reciprocal edge pairs.  
-Everything begins with distinction. Everything collapses without it.
+A minimal formal theory of structure based on reciprocal edge pairs. Everything begins with distinction. Everything collapses without it.
 
 ## Overview
 
