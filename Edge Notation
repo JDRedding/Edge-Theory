@@ -1,0 +1,22 @@
+Types:
+D : AdmissibleDistinction
+T : PrimitiveTension
+R : ReciprocalExpression
+
+Definitions:
+T(D) := PrimitivePolarization(D)
+
+R(D) := {AB, BA}
+
+Aspects(R(D)) := {
+    Distinction,
+    Reciprocity,
+    Orientation,
+    PrimitiveDynamics,
+    PrimitiveClosure,
+    Standing
+}
+
+Cardinality(Aspects(R(D))) = 6
+
+PrimitiveArtifact(D) := R(D)
